@@ -1,0 +1,97 @@
+﻿source,target,type,gender,forbidden,notes
+Traveler,مسافر,character,f,رحالة|الرحّالة,البطلة: المسافرة (بالمؤنث في الخطاب عنها وإليها). المسافرون الآخرون: المسافر بالمذكر حسب السياق
+Travelers,مسافر,term,pl,رحالة,المسافرون / المسافرين
+Predecessor,سلف,character,,,السَّلَف (المسافر الذي سبق البطلة) (اعتمده المستخدم 2026-11-13)
+Pathfinder,مستكشف,character,m,,المستكشف (اعتمده المستخدم 2026-11-13)
+Warden,حارس,character,,,الحارس (اعتمده المستخدم 2026-11-13)
+Visitor,زائر,character,,,الزائر
+Weronika,فيرونيكا,character,f,ويرونيكا,فيرونيكا كامينسكا (الأصل يكتب Kamiński وKamińska؛ بالعربي صيغة المؤنث كامينسكا دائماً)
+Kamiński,كامينسكا,character,f,كامينسكي,اسم عائلة فيرونيكا بصيغة المؤنث
+Kamińska,كامينسكا,character,f,,
+Gabriel,غابرييل,character,m,جبريل|جابرييل,غابرييل باريكا
+Artur,أرتور,character,m,آرثر,أرتور باريكا
+Roman Baryka,رومان,character,m,,رومان باريكا
+Baryka,باريكا,character,,,اسم العائلة
+Edward,إدوارد,character,m,,إدوارد فيشنيفسكي
+Wiśniewski,فيشنيفسكي,character,m,ويسنيوسكي,
+Zybert,زيبرت,character,m,,د. داويد زيبرت (Dawid تُنطق دافيد): الدكتور دافيد زيبرت
+Dawid,دافيد,character,m,داود,
+Angela,أنجيلا,character,f,,أنجيلا فوجنياك
+Woźniak,فوجنياك,character,f,,
+Eliza,إليزا,character,f,,
+Wojciech,فويتشخ,character,m,ووجسيك,الأب فويتشخ / الجنرال فويتشخ
+Dobrucki,دوبروتسكي,character,m,,يان دوبروتسكي، الوزير دوبروتسكي
+Michał,ميخاو,character,m,ميشال,ميخاو ريباك
+Rybak,ريباك,character,m,,
+Dzik,جيك,character,m,دزيك,سيباستيان جيك، الرقيب جيك
+Szubrykowski,شوبريكوفسكي,character,m,,ألويزي شوبريكوفسكي
+Alojzy,ألويزي,character,m,,
+Rączka,رونتشكا,character,m,,أندجي رونتشكا
+Andrzej,أندجي,character,m,أندريه,
+Elżbieta,إلجبييتا,character,f,اليزابيث,إلجبييتا كرافتشيك
+Krawczyk,كرافتشيك,character,,,
+Konarski,كونارسكي,character,m,,الرفيق كونارسكي
+Jaruzelski,ياروزيلسكي,character,m,جاروزلسكي,الجنرال ياروزيلسكي (شخصية تاريخية)
+Marcel,مارسيل,character,m,,
+Cutters,كاترز,character,m,,العميل كاترز (بطل قصص مصورة داخل اللعبة)
+Collective,جماعة,term,,التجمع,الجماعة (المنظمة التي ترسل المسافرين) (اعتمده المستخدم 2026-11-13)
+Orphans,يتامى,term,pl,أيتام,اليتامى (الأعداء)
+Doppel,قرين,term,,دوبل,قرين = doppelganger. Jaw-Doppel ← قرين الفك، Terror-Doppel ← قرين الرعب
+Tracker,متعقب,term,m,,المتعقِّب (عدو)
+Merging,ندم,term,,,الاندماج؛ الفعل يندمج/تندمج (الجذع ندم يطابق الاثنين)
+Biomass,كتلة,term,,,الكتلة الحيوية / كتلة حيوية (الجذع كتلة يطابق الصيغتين؛ S5)
+Nest,عش,term,,,العش (تجمع الكتلة الحيوية)
+The Change,تحول,term,,تغيير,التحوُّل؛ الفعل: يتحوّل. (Change العامة في الإعدادات = تغيير، لذلك المصدر هنا The Change)
+process of Change,تحول,term,,تغيير,عملية التحوُّل
+Essence,جوهر,term,,خلاصة,الجوهر
+Essences,جواهر,term,pl,خلاصات,الجواهر
+Extraction,استخلاص,term,,استخراج,الاستخلاص (سحب الجوهر)
+Extract,,term,,استخراج|يستخرج,يستخلص / استخلصتُ (فعل؛ بلا فحص آلي لأن الصيغ تتغير)
+Target,,term,,,الهدف (مصطلح لعب: من يجب استخلاصه). بلا فحص آلي لأن Target كلمة عامة
+Vocation,ندا,term,,مهنة|وظيفة,النداء (الجذع ندا يطابق ندائي ونداؤنا). اعتمده المستخدم 2026-11-13
+Ascendance,ارتقاء,term,,صعود,الارتقاء؛ Ascendance Sequence ← تسلسل الارتقاء
+Phylactery,حرز,item,,تميمة,الحِرز (وعاء يحفظ الجواهر) (اعتمده المستخدم 2026-11-13)
+Relic,أثر,item,,تحفة,الأثر؛ Relic module ← وحدة الأثر
+Anomaly,شاذ,term,,شذوذ,الظاهرة الشاذة (لا تستخدم الشذوذ)
+Oddities,غرائب,term,pl,,الغرائب؛ Time Oddities ← غرائب الزمن
+Time Rift,صدع الزمن,place,,شق,صدع الزمن
+Rift,صدع,place,,شق,الصدع
+Dive Point,نقطة الغوص,place,,,
+Isolation Zone,منطقة العزل,place,,,
+the Terminal,طرفية,place,,محطة,الطرفية (جهاز السفر). المصدر the Terminal لأن terminal بمعنى قاتل تأتي صفة. اعتمده المستخدم 2026-11-13
+Travelog,سجل,item,,,سجل الرحلة؛ Predecessor's Travelog ← سجل رحلة السَّلَف (الجذع سجل يطابق الصيغتين؛ S5)
+Mental Condition Index,مؤشر الحالة العقلية,term,,,
+Energy,طاق,term,,,الطاقة (الجذع طاق يطابق طاقتها أيضاً). عملة المتجر
+Cores,,term,pl,,النوى (عملة)؛ بلا فحص آلي
+Shell,درع,item,,قوقعة|صدفة,الدرع (بدلة المسافرة)؛ Shell's Core ← نواة الدرع
+Shell Patch,رقعة الدرع,item,,,رقعة الدرع (صغيرة/متوسطة/كبيرة)
+Pyre,جمر,item,,محرقة,الجمر (مورد الحرق) (اعتمده المستخدم 2026-11-13)
+Gravity Boots,حذاء الجاذبية,item,,جزمة,
+Blueprint,مخطط,item,,,مخطط التصنيع
+fabrication,تصنيع,term,,تلفيق,التصنيع؛ fabrication scheme ← مخطط تصنيع
+Anvil,سندان,item,,,السندان (منضدة التطوير). Anvil of the Collective (Normal) ← سندان الجماعة (عادي)
+Audiolog,تسجيل صوتي,item,,,
+Dagger,خنجر,item,,,
+Sword,سيف,item,,,
+Hammer,مطرقة,item,,,
+Mace,هراوة,item,,صولجان,
+Lance,رمح,item,,,
+Javelin,مزراق,item,,,
+Arbalest,قوس,item,,,القوس النشّابي؛ Arbalest Bolt ← سهم القوس
+Handgun,مسدس,item,,,
+Shotgun,خرطوش,item,,,بندقية الخرطوش
+Machinegun,رشاش,item,,,
+Launcher,قاذف,item,,,القاذفة
+Carbine,كاربين,item,,,
+New Dawn,فجر الجديد,place,,نيو داون,الفجر الجديد (الجذع فجر الجديد يطابق للفجر الجديد أيضاً). اسم المدينة/الحي (مستوحى من نوفا هوتا). شعار اللعبة يبقى لاتينياً
+Steelworks,مصنع الصلب,place,,,
+Unity Hospital,مستشفى الوحدة,place,,,
+Central Square,الساحة المركزية,place,,,
+Christmas Market,سوق عيد الميلاد,place,,الكريسماس,
+Cauldron,مرجل,place,,,المِرجل؛ Cauldron Control Room ← غرفة التحكم بالمرجل
+Changed Church,الكنيسة المتحولة,place,,,
+The Torch,شعلة,item,,مشعل,الشعلة؛ Torch Fuel ← وقود الشعلة
+Inventory,حقيبة,ui,,مخزون,الحقيبة (الواجهة)
+Stash,مخزن,ui,,,المخزن
+Workstation,العمل,place,,,محطة العمل / محطات العمل
+Shiftblade,نصل التحول,item,,,نصل التحوّل EPH-611

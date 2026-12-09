@@ -1,0 +1,210 @@
+{
+  "std": "1.0",
+  "created": "2026-11-07",
+  "game": {
+    "name": "Cronos: The New Dawn",
+    "slug": "Cronos",
+    "engine": "unreal",
+    "engine_version": "",
+    "version": "installed_20261107",
+    "store": "",
+    "notes": "Extraction only, requested by user. Version is a local extraction-date label, not a confirmed game build. Existing workspace path retained."
+  },
+  "langs": {
+    "source": "en",
+    "target": "ar"
+  },
+  "render": {
+    "mode": "logical",
+    "harakat": "keep",
+    "digits": "western",
+    "decision": "D-011"
+  },
+  "roles": [
+    "tech",
+    "translation",
+    "operator"
+  ],
+  "tables": [
+    {
+      "file": "03_translation/tables/dialogue.csv",
+      "from": "02_extracted/{ver}/Cronos/Content/Localization/Dialog/en/Dialog.locres",
+      "tool": "tools/extract_all_texts.py (vendored skill parser with standard magic adapter)",
+      "key": [
+        "namespace",
+        "key"
+      ],
+      "main": true
+    },
+    {
+      "file": "03_translation/tables/game.csv",
+      "from": "02_extracted/{ver}/Cronos/Content/Localization/Game/en/Game.locres",
+      "tool": "tools/extract_all_texts.py (vendored skill parser with standard magic adapter)",
+      "key": [
+        "namespace",
+        "key"
+      ],
+      "main": false
+    },
+    {
+      "file": "03_translation/tables/xess.csv",
+      "from": "02_extracted/{ver}/Cronos/Plugins/XeSS/Content/Localization/XeSS/en/XeSS.locres",
+      "tool": "tools/extract_all_texts.py (vendored skill parser with standard magic adapter)",
+      "key": [
+        "namespace",
+        "key"
+      ],
+      "main": false
+    },
+    {
+      "file": "03_translation/tables/engine.csv",
+      "from": "02_extracted/{ver}/Engine/Content/Localization/Engine/en/Engine.locres",
+      "tool": "tools/extract_all_texts.py (vendored skill parser with standard magic adapter)",
+      "key": [
+        "namespace",
+        "key"
+      ],
+      "main": false
+    },
+    {
+      "file": "03_translation/tables/onlinesubsystem.csv",
+      "from": "02_extracted/{ver}/Engine/Plugins/Online/OnlineSubsystem/Content/Localization/OnlineSubsystem/en/OnlineSubsystem.locres",
+      "tool": "tools/extract_all_texts.py (vendored skill parser with standard magic adapter)",
+      "key": [
+        "namespace",
+        "key"
+      ],
+      "main": false
+    },
+    {
+      "file": "03_translation/tables/onlinesubsystemsteam.csv",
+      "from": "02_extracted/{ver}/Engine/Plugins/Online/OnlineSubsystemSteam/Content/Localization/OnlineSubsystemSteam/en/OnlineSubsystemSteam.locres",
+      "tool": "tools/extract_all_texts.py (vendored skill parser with standard magic adapter)",
+      "key": [
+        "namespace",
+        "key"
+      ],
+      "main": false
+    },
+    {
+      "file": "03_translation/tables/onlinesubsystemutils.csv",
+      "from": "02_extracted/{ver}/Engine/Plugins/Online/OnlineSubsystemUtils/Content/Localization/OnlineSubsystemUtils/en/OnlineSubsystemUtils.locres",
+      "tool": "tools/extract_all_texts.py (vendored skill parser with standard magic adapter)",
+      "key": [
+        "namespace",
+        "key"
+      ],
+      "main": false
+    },
+    {
+      "file": "03_translation/tables/dialogue_extra.csv",
+      "from": "02_extracted/{ver}/legacy_assets",
+      "tool": "tools/scan_asset_texts.py",
+      "key": [
+        "id"
+      ],
+      "main": false
+    },
+    {
+      "file": "03_translation/tables/player_asset_texts.csv",
+      "from": "02_extracted/{ver}/legacy_assets",
+      "tool": "tools/extract_player_texts.py",
+      "key": [
+        "id"
+      ],
+      "main": false
+    },
+    {
+      "file": "03_translation/tables/credits_legal.csv",
+      "from": "01_original/{ver}/Cronos/Content/Movies/CREDITS CRONOS.txt",
+      "tool": "tools/finish_player_catalog.py",
+      "key": [
+        "id"
+      ],
+      "main": false
+    }
+  ],
+  "fonts": [
+    {
+      "arabic_src": "04_fonts/src/NotoNaskhArabicUI-Regular.ttf",
+      "license": "OFL-1.1",
+      "build": "tools/build_fonts.py",
+      "out": "04_fonts/build/*_ar.ttf",
+      "targets": "Cronos/Content/Game/UI/Fonts/*.ufont (11 Latin fonts)",
+      "decision": "D-012"
+    }
+  ],
+  "vars": {
+    "project": "Cronos",
+    "locres_rel": "Cronos/Content/Localization/Dialog/en/Dialog.locres"
+  },
+  "pipeline": [
+    {
+      "name": "extract_dialogue",
+      "run": "{py} tools/extract_dialogue.py",
+      "enabled": false,
+      "note": "Archived broad scan; current delivery uses typed player text extraction."
+    },
+    {
+      "name": "extract_all_texts",
+      "run": "{py} tools/extract_all_texts.py"
+    },
+    {
+      "name": "extract_assets",
+      "run": "{py} tools/extract_assets.py"
+    },
+    {
+      "name": "scan_asset_texts",
+      "run": "{py} tools/scan_asset_texts.py",
+      "enabled": false,
+      "note": "Archived broad scan; current delivery uses typed player text extraction."
+    },
+    {
+      "name": "organize_candidates",
+      "run": "{py} tools/organize_candidates.py",
+      "note": "Archived broad scan; current delivery uses typed player text extraction.",
+      "enabled": false
+    },
+    {
+      "name": "player_texts",
+      "run": "{py} tools/extract_player_texts.py"
+    },
+    {
+      "name": "finish_player_catalog",
+      "run": "{py} tools/finish_player_catalog.py"
+    },
+    {
+      "name": "fonts",
+      "run": "{py} tools/build_fonts.py",
+      "note": "D-012: merge NotoNaskhArabicUI into 11 UI fonts -> 04_fonts/build/*_ar.ttf"
+    },
+    {
+      "name": "patch",
+      "run": "{py} tools/build_patch.py",
+      "note": "D-011 logical: Game+Dialog locres from target (player scope, audit gate) + fonts -> 07_patch/Cronos/Content/Paks/zz_Arabic_P.pak"
+    }
+  ],
+  "paths": {
+    "game_dir": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Cronos. The New Dawn",
+    "scripts": "tools/vendor/game-arabization"
+  },
+  "releases": [],
+  "player_delivery": {
+    "folder": "02_extracted/{ver}/player_texts",
+    "all_texts": "all_player_texts.csv",
+    "plain_text": "all_player_texts_only.txt",
+    "main_menu": "main_menu_and_settings_only.txt",
+    "dialogue": "all_dialogue_only.txt",
+    "bundle": "Cronos_Game_Texts_Only.zip"
+  },
+  "agent_navigation": {
+    "entry": "AGENTS.md",
+    "claude_entry": "CLAUDE.md",
+    "human_map": "00_admin/FILE_MAP.md",
+    "manifest": "00_admin/agent_manifest.json",
+    "scope": "00_admin/player_text_scope.csv",
+    "handoff_prompt": "00_admin/prompts/START_AGENT_AR.md",
+    "lookup_tool": "tools/agent_map.py",
+    "current_capability": "Arabic patch build for locres (Game+Dialog) + fonts: l10n_ws build --only fonts --only patch (verified against in-game test pak). Asset texts (player_asset_texts.csv) not injectable yet."
+  }
+}

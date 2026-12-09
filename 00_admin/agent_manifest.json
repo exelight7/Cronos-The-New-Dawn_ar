@@ -1,0 +1,171 @@
+{
+  "schema": "cronos-agent-map-1",
+  "project_root_hint": "C:\\1\\metro_ar\\Cronos The New Dawn_ar",
+  "game_version": "installed_20261107",
+  "scope_file": "00_admin/player_text_scope.csv",
+  "scope_sha256": "a344f0138130c760b4499600a66ca08a2b35fa54de9530d19db586a590719948",
+  "player_records": 9821,
+  "working_tables": [
+    {
+      "name": "dialogue",
+      "file": "03_translation/tables/dialogue.csv",
+      "key_columns": [
+        "namespace",
+        "key"
+      ],
+      "columns": [
+        "namespace",
+        "key",
+        "source",
+        "target"
+      ],
+      "total_records": 2626,
+      "player_records": 2626,
+      "outside_player_scope": 0,
+      "non_target_structure_sha256": "d0fcb5811403f2e6c2d0d576824cc4495cd0422a63ba10827a83f1c1ad3bb9e6"
+    },
+    {
+      "name": "game",
+      "file": "03_translation/tables/game.csv",
+      "key_columns": [
+        "namespace",
+        "key"
+      ],
+      "columns": [
+        "namespace",
+        "key",
+        "source",
+        "target"
+      ],
+      "total_records": 3818,
+      "player_records": 3782,
+      "outside_player_scope": 36,
+      "non_target_structure_sha256": "e0fe5c229322870f73259d3f4ac677bb2ad71196e0ee4b97fcb152d70177a8fc"
+    },
+    {
+      "name": "assets",
+      "file": "03_translation/tables/player_asset_texts.csv",
+      "key_columns": [
+        "id"
+      ],
+      "columns": [
+        "id",
+        "category",
+        "namespace",
+        "key",
+        "source",
+        "target",
+        "origin",
+        "asset",
+        "offset"
+      ],
+      "total_records": 3412,
+      "player_records": 3412,
+      "outside_player_scope": 0,
+      "non_target_structure_sha256": "24637a8b0f828130601ba2a1450ce1ae894acc6c9fa87473f468df6bd30ebec6"
+    },
+    {
+      "name": "credits",
+      "file": "03_translation/tables/credits_legal.csv",
+      "key_columns": [
+        "id"
+      ],
+      "columns": [
+        "id",
+        "category",
+        "namespace",
+        "key",
+        "source",
+        "target",
+        "origin",
+        "asset",
+        "offset"
+      ],
+      "total_records": 1,
+      "player_records": 1,
+      "outside_player_scope": 0,
+      "non_target_structure_sha256": "dfd6ec3131a2ef8db0c2666aaecd7bda4968b3a920807f870f3deabd402106fe"
+    }
+  ],
+  "read_order": [
+    "AGENTS.md",
+    "STATUS.md",
+    "00_admin/FILE_MAP.md",
+    "00_admin/DECISIONS.md"
+  ],
+  "paths": {
+    "originals": "01_original/installed_20261107",
+    "raw_assets": "02_extracted/installed_20261107/legacy_assets",
+    "player_delivery": "02_extracted/installed_20261107/player_texts",
+    "working_tables": "03_translation/tables",
+    "glossary": "03_translation/glossary.csv",
+    "incoming": "03_translation/incoming/installed_20261107",
+    "audit": "08_qa/audit",
+    "build_logs": "06_build/logs",
+    "patch": "07_patch",
+    "backups": "backups"
+  },
+  "reference_only_tables": [
+    "dialogue_extra.csv",
+    "engine.csv",
+    "xess.csv",
+    "onlinesubsystem.csv",
+    "onlinesubsystemsteam.csv",
+    "onlinesubsystemutils.csv"
+  ],
+  "duplicate_reference": {
+    "file": "dialogue_extra.csv",
+    "rows": 39,
+    "canonical": "player_asset_texts.csv",
+    "canonical_id_rule": "dialogue_template| + reference id"
+  },
+  "source_catalog_reference": {
+    "file": "02_extracted/installed_20261107/player_texts/all_player_texts.csv",
+    "sha256": "d98cfcb68e28754813be46d531a43a53ea6adf1a22d8a7ce4c895914938b3a5a"
+  },
+  "capabilities": {
+    "extraction": "verified",
+    "editable_translation_tables": "ready",
+    "current_build": "English source catalog regeneration; ignores target translations",
+    "arabic_injection_and_packaging": "not implemented",
+    "arabic_fonts_and_runtime_rendering": "not tested"
+  },
+  "offsets": "Provenance only. Typed asset offsets usually address sibling .uexp structure starts. Never patch text directly at them.",
+  "csv_contract": {
+    "encoding": "utf-8-sig",
+    "delimiter": ",",
+    "editable_column": "target",
+    "preserve": "All other columns, headers, row order, source whitespace, placeholders and rich-text tags"
+  },
+  "navigation": {
+    "workflow": "00_admin/AI_WORKFLOW.md",
+    "overview_command": "python -X utf8 tools/agent_map.py overview",
+    "batch_command": "python -X utf8 tools/agent_map.py batch --category main_menu --limit 25",
+    "batch_max_records": 100,
+    "writes": false,
+    "locking_unit": "entire canonical CSV",
+    "startup_command": "python -X utf8 tools/agent_doctor.py --json"
+  },
+  "evidence_index": [
+    {
+      "purpose": "Player delivery counts and hashes",
+      "file": "08_qa/audit/player_text_delivery.json"
+    },
+    {
+      "purpose": "Typed FText and StringTable extraction",
+      "file": "08_qa/audit/player_text_extraction.json"
+    },
+    {
+      "purpose": "Dialog/Game keys across 15 cultures",
+      "file": "08_qa/audit/player_localization_key_coverage.json"
+    },
+    {
+      "purpose": "Legacy package conversion",
+      "file": "08_qa/audit/legacy_asset_extraction.json"
+    },
+    {
+      "purpose": "Navigation pagination checks",
+      "file": "08_qa/audit/agent_navigation_check.json"
+    }
+  ]
+}
